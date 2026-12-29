@@ -1,0 +1,1 @@
+var e=document.documentElement,t=()=>e.dataset.motion!==`off`;function n(){try{e.dataset.motion=localStorage.getItem(`motion`)??e.dataset.motion}catch{}}function r(t){e.dataset.motion=t?`on`:`off`;try{localStorage.setItem(`motion`,e.dataset.motion)}catch{}}export{n,r,t};

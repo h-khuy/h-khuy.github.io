@@ -1,0 +1,21 @@
+# Khanh Huy Hua
+
+> AI Engineer. I build camera AI for retail and factory clients, from the first site visit to deployment.
+
+## About
+
+- [Profile](/profile.md): Who I am, how a client project runs, and how to reach me.
+- [Experience](/experience.md): Jobs, education, awards and tools.
+- [Papers](/papers.md): Peer-reviewed papers, with links to the publishers.
+- [Study log](/study.md): AI system design topics I studied.
+
+## Projects
+
+- [Self-checkout loss detection](/projects/self-checkout.md): Camera-only loss detection for supermarket self-checkouts. I designed it, trained the product detector and built the alert now running in production.
+- [Product quality inspection](/projects/product-inspection.md): I built camera-based color and size checks for manufactured products, and proposed one defect model shared across product types.
+- [One defect model for many products](/projects/one-defect-model.md): I am studying whether one defect-detection model can serve many product types, so a factory does not have to train and maintain a separate model for each product. The evaluation runs on public benchmarks.
+- [Video library search and logo misuse detection](/projects/video-library-search.md): A self-hosted video library you can search in Vietnamese or English. It also finds a brand's logo from a few reference images, looks for misuse in the scenes where it appears, and sends uncertain or positive cases to a human review queue.
+- [Local multilingual document Q&A](/projects/document-qa.md): A local system that answers questions over documents in Vietnamese, English and Japanese, with citations checked against the source. It uses hybrid retrieval with reranking, and retrieval changes were measured on a fixed development set.
+- [Real-time video and edge](/projects/real-time-video.md): I integrated detection and extended the tracking in the company's real-time video pipeline, and ran person detection on edge boards.
+- [Carton label reading](/projects/carton-label-reading.md): I deployed real-time label detection and OCR on a Raspberry Pi, so transport robots could take each carton to its assigned location.
+- [Counting and pallet recognition](/projects/warehouse-vision.md): I built product counting for dispatch monitoring and pallet recognition for warehouse robots.
