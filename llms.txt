@@ -7,7 +7,6 @@
 - [Profile](/profile.md): Who I am, how a client project runs, and how to reach me.
 - [Experience](/experience.md): Jobs, education, awards and tools.
 - [Papers](/papers.md): Peer-reviewed papers, with links to the publishers.
-- [Study log](/study.md): AI system design topics I studied.
 
 ## Projects
 
