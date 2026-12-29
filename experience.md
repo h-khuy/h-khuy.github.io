@@ -14,6 +14,6 @@
 
 - Computer vision: PyTorch, OpenCV, CNN and Transformer models, object detection (YOLO, RF-DETR), segmentation (SAM), multi-object tracking (ByteTrack, BoT-SORT), OCR, re-identification, anomaly detection
 - Data and evaluation: model training and fine-tuning, data labeling, error analysis, mAP, precision and recall, AUROC
-- Deployment and edge: real-time video pipelines (RTSP, ffmpeg, Kafka, MQTT), ONNX Runtime, TensorRT, INT8 and FP16 inference, NVIDIA Jetson, Orange Pi, Raspberry Pi
+- Deployment and edge: real-time video pipelines (RTSP, FFmpeg, Kafka, MQTT), ONNX Runtime, TensorRT, INT8 and FP16 inference, NVIDIA Jetson, Orange Pi, Raspberry Pi
 - LLM and multimodal: vision-language models (Qwen3-VL, SigLIP 2, OWLv2), RAG, hybrid search, reranking
 - Programming: Python, SQL, Docker, FastAPI, Linux, Git

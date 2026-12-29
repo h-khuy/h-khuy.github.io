@@ -4,7 +4,7 @@ AI Engineer, Ho Chi Minh City, Vietnam
 
 I build camera AI for retail and factory clients, from the first site visit to deployment.
 
-I work in research and development, focused on computer vision and multimodal AI. Three peer-reviewed papers, one as first author.
+My R&D work focuses on computer vision and multimodal AI, with three peer-reviewed papers, one as first author.
 
 ## How a client project runs
 

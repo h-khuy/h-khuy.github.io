@@ -14,7 +14,7 @@ YOLOv5 traffic-light detection for a simulated autonomous vehicle in ROS2.
 - Venue: ISBM 2025, Springer LNNS
 - Link: https://link.springer.com/chapter/10.1007/978-3-032-13003-7_25
 
-Compares five YOLO versions, v8 to v12, in one multi-camera people tracking pipeline on AI City Challenge 2024 data.
+Benchmarks five YOLO versions (v8 to v12) in a single multi-camera people-tracking pipeline on AI City Challenge 2024 data.
 
 ## Optimizing YOLO Performance for Traffic Light Detection and End-to-End Steering Control for Autonomous Vehicles in Gazebo-ROS2
 

@@ -3,4 +3,4 @@
 - Context: Personal project
 - Year: 2026
 
-A local system that answers questions over documents in Vietnamese, English and Japanese, with citations checked against the source. It uses hybrid retrieval with reranking, and retrieval changes were measured on a fixed development set.
+A local Q&A system for Vietnamese, English and Japanese documents, with citations checked against the source. Built on hybrid retrieval with reranking, with retrieval changes benchmarked on a fixed development set.
