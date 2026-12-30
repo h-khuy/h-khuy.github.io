@@ -11,6 +11,7 @@
 ## Projects
 
 - [Self-checkout loss detection](/projects/self-checkout.md): Camera-only loss detection for supermarket self-checkouts. I designed the system, trained the product detector and built the alert now running in production.
+- [Multi-camera people tracking](/projects/multi-camera-tracking.md): One number per person across several cameras. On live video, people are matched by their position on a shared floor plan, a version I worked on with the team. On recorded video they can be matched by appearance, as in a paper I co-authored.
 - [Product quality inspection](/projects/product-inspection.md): I built camera-based color and size inspection for manufactured products, and proposed a single defect model shared across product types.
 - [One defect model for many products](/projects/one-defect-model.md): Exploring whether a single defect-detection model can cover many product types, so that factories do not have to train and maintain a separate model for each product. Evaluation so far is exploratory, on public benchmarks.
 - [Video library search and logo misuse detection](/projects/video-library-search.md): A self-hosted video library searchable in Vietnamese and English. It also locates brand logos from a few reference images, checks each scene with a logo for misuse and sends flagged or uncertain cases to a human review queue.

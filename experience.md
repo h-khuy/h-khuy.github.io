@@ -1,6 +1,6 @@
 # Experience
 
-- AI Engineer, CXVIEW (Sep 2025 to present): [Self-checkout loss detection](/projects/self-checkout.md), [Product quality inspection](/projects/product-inspection.md), [Real-time video and edge](/projects/real-time-video.md)
+- AI Engineer, CXVIEW (Sep 2025 to present): [Self-checkout loss detection](/projects/self-checkout.md), [Multi-camera people tracking](/projects/multi-camera-tracking.md), [Product quality inspection](/projects/product-inspection.md), [Real-time video and edge](/projects/real-time-video.md)
 - AI Engineer, NextRobotics (May 2024 to Feb 2025): [Carton label reading](/projects/carton-label-reading.md), [Counting and pallet recognition](/projects/warehouse-vision.md)
 - Research Collaborator, FPT University LAB (Aug 2022 to present): [3 papers](/papers.md)
 - Bachelor of Software Engineering, FPT University, Can Tho (2021 to 2025)
